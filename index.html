@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>광고 제작 스케줄러</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ── Left Panel ── -->
+    <div class="panel-left">
+      <div class="panel-header">
+        <h1>광고 제작 스케줄러</h1>
+      </div>
+
+      <div class="panel-body">
+
+        <!-- On-air Date -->
+        <div class="date-section">
+          <div class="section-label">온에어 날짜</div>
+          <input type="date" id="onair-date" class="date-input"
+                 min="2024-01-01" max="2028-12-31">
+        </div>
+
+        <!-- Schedule Items -->
+        <div>
+          <div class="items-header">
+            <div class="section-label" style="margin-bottom:0">스케줄 항목</div>
+            <button id="add-item" class="btn-add">＋ 항목 추가</button>
+          </div>
+          <div id="schedule-list" class="schedule-list"></div>
+        </div>
+
+      </div>
+
+      <div class="panel-footer">
+        <button id="download-ppt" class="btn-download">PPT 다운로드</button>
+      </div>
+    </div>
+
+    <!-- ── Right Panel ── -->
+    <div class="panel-right">
+      <div id="calendar-preview">
+        <div class="preview-empty">
+          <div class="icon">📅</div>
+          <p>온에어 날짜를 선택하면 스케줄이 표시됩니다.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- pptxgenjs from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/libs/pptxgen.bundle.js"></script>
+
+  <script src="js/holidays.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/pptx-gen.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
